@@ -1,5 +1,5 @@
 #This file contains a self-published geofeed as defined in http://tools.ietf.org/html/draft-google-self-published-geofeeds-02 (draft02)
-#Generated on 11-12-2026 12:59:07
+#Generated on 11-12-2026 13:45:13
 #If you have any questions or need assistance with the data, please contact us.
 #prefix,country_code,region_code,city,postal
 # North America
@@ -167,6 +167,8 @@
 44.30.30.0/25,TW,TW-TPE,Taipei,
 44.30.30.128/25,TW,TW-TPE,Taipei,
 23.175.25.0/24,TW,TW-TPE,Taipei,
+44.30.230.0/24,TW,TW-TPE,Taipei,
+44.30.231.0/24,TW,TW-TPE,Taipei,
 
 # Cooperating Partners
 2602:f919:109::/48,SG,SG-01,Singapore,
