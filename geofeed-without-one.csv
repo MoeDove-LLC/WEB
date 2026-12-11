@@ -166,6 +166,8 @@
 44.30.30.0/25,TW,TW-TPE,Taipei,
 44.30.30.128/25,TW,TW-TPE,Taipei,
 23.175.25.0/24,TW,TW-TPE,Taipei,
+44.30.230.0/24,TW,TW-TPE,Taipei,
+44.30.231.0/24,TW,TW-TPE,Taipei,
 
 # Cooperating Partners
 2602:f919:109::/48,SG,SG-01,Singapore,
