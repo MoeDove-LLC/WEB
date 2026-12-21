@@ -1,5 +1,5 @@
 #This file contains a self-published geofeed as defined in http://tools.ietf.org/html/draft-google-self-published-geofeeds-02 (draft02)
-#Generated on 21-12-2026 03:21:30
+#Generated on 21-12-2026 06:35:27
 #If you have any questions or need assistance with the data, please contact us.
 #prefix,country_code,region_code,city,postal
 # North America
@@ -63,6 +63,9 @@
 2a13:a5c3:1940::/43,CN,CN-SD,qingdao,
 2a13:a5c3:1a00::/42,CN,CN-HI,Haikou,
 2a13:a5c3:1a40::/42,CN,CN-HI,Sanya,
+#Oceania
+2a0f:1cc0:7000::/44,NZ,NZ-AUK,Auckland,
+23.152.44.0/24,NZ,NZ-AUK,Auckland,
 
 #LYCHEEN-DIA-B
 2602:f92a:fe00::/48,CN,CN-BJ,Beijing,
