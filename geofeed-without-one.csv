@@ -62,6 +62,9 @@
 2a13:a5c3:1940::/43,CN,CN-SD,qingdao,
 2a13:a5c3:1a00::/42,CN,CN-HI,Haikou,
 2a13:a5c3:1a40::/42,CN,CN-HI,Sanya,
+#Oceania
+2a0f:1cc0:7000::/44,NZ,NZ-AUK,Auckland,
+23.152.44.0/24,NZ,NZ-AUK,Auckland,
 
 #LYCHEEN-DIA-B
 2602:f92a:fe00::/48,CN,CN-BJ,Beijing,
