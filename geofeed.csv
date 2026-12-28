@@ -1,5 +1,5 @@
 #This file contains a self-published geofeed as defined in http://tools.ietf.org/html/draft-google-self-published-geofeeds-02 (draft02)
-#Generated on 27-12-2026 03:40:20
+#Generated on 28-12-2026 04:02:04
 #If you have any questions or need assistance with the data, please contact us.
 #prefix,country_code,region_code,city,postal
 # North America
@@ -385,8 +385,8 @@
 
 # === Community Geofeed (from moegeo) ===
 # Geofeed Community Aggregation by MoeDove LLC
-# Generated at: 2026-12-26T08:05:03.794725+00:00
-# Total prefixes: 997
+# Generated at: 2026-12-27T08:06:49.210678+00:00
+# Total prefixes: 1010
 
 # AS135671 - RBB InfoTech - Last change: Wed, 26 Aug 2026 09:08:39 GMT
 44.31.28.0/24,US,US-MO,Kansas City,
@@ -662,6 +662,20 @@
 44.30.169.0/24,US,US-CA,San Diego,
 44.30.169.0/25,US,US-CA,San Diego,
 44.30.169.128/25,US,US-CA,San Diego,
+
+# AS209294 - FansNET - Last change: Mon, 18 May 2026 09:38:43 GMT
+44.31.212.1/32,CN,CN-HB,Wuhan,
+44.31.212.2/31,HK,,,
+44.31.212.4/31,JP,JP-13,Tokyo,
+44.31.212.6/31,JP,JP-13,Tokyo,
+44.31.212.8/31,JP,JP-13,Tokyo,
+44.31.212.10/31,US,US-MO,Kansas City,
+44.31.212.14/31,HK,,,
+44.31.212.16/31,NL,NL-NH,Amsterdam,
+44.31.212.24/29,JP,JP-13,Tokyo,
+44.31.212.128/25,JP,JP-13,Tokyo,
+2a01:e281:a400::/48,CN,CN-HB,Wuhan,
+2a01:e281:a410::/44,JP,JP-13,Tokyo,
 
 # AS210352 - ZeroWolf Network - Last change: Sun, 20 Dec 2026 12:48:05 GMT
 199.19.20.0/24,TW,TW-TPE,Taipei,
@@ -1395,7 +1409,7 @@
 2a0f:5707:fa30::/48,AU,AU-NSW,Sydney,
 2a0f:5707:fafa::/48,DE,DE-HE,Frankfurt,
 
-# AS54286 - Taipei101 Network LLC - Last change: Sat, 21 Nov 2026 09:06:40 GMT
+# AS54286 - Taipei101 Network LLC - Last change: Sun, 27 Dec 2026 08:06:47 GMT
 23.147.120.0/24,US,US-CA,El Segundo,90245
 64.49.28.0/24,US,US-CA,El Segundo,90245
 23.147.120.232/32,KR,KR-11,Seoul,1006
@@ -1406,7 +1420,6 @@
 23.147.120.253/32,TW,TW-TTT,Lyudao Township,951004
 23.147.120.254/32,TW,TW-TTT,Lyudao Township,951005
 2602:faa8:205::/48,US,US-CA,El Segundo,90245
-85.149.222.0/24,TW,TW-TTT,Lyudao Township,951005
 2602:faa8:89::/48,TW,TW-TTT,Lyudao Township,951005
 2602:faa8:204::/48,TW,TW-TTT,Lyudao Township,951005
 2a14:7dc0:530::/48,TW,TW-TTT,Lyudao Township,951005
@@ -1433,6 +1446,8 @@
 205.207.248.0/22,US,US-CA,El Segundo,90245
 2602:faa8:759::/48,US,US-CA,El Segundo,90245
 2602:faa8:90::/44,US,US-CA,El Segundo,90245
+85.149.222.0/24,SG,SG-01,Downtown Core,18906
+2602:faa8:784::/48,US,US-CA,El Segundo,90245
 
 # AS62711 - Maxwell Telecom LLC - Last change: Tue, 03 Nov 2026 04:52:26 GMT
 23.175.200.0/24,US,US-CA,Los Angeles,
